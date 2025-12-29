@@ -1,0 +1,3 @@
+import turtle
+turtle.bgcolor("lightblue")
+t = turtle.Turtle()

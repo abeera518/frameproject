@@ -1,0 +1,11 @@
+import turtle
+turtle.bgcolor("lightblue")
+t=turtle.Turtle()
+t.pensize(3)
+for i in range(2):
+    t.forward(200)
+    t.right(90)
+    t.forward(200)
+    t.right(90)
+
+turtle.done()
